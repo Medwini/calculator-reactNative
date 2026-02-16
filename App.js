@@ -133,6 +133,7 @@ export default function App() {
             </View>
           ))}
         </View>
+        <Text className="text-white text-center mt-2">Copyright Medwini 💕</Text>
       </View>
     </View>
   );
